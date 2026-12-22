@@ -1,0 +1,9 @@
+build/
+dist/
+*.pdb
+*.obj
+*.ilk
+*.exp
+*.lib
+.vs/
+out/
